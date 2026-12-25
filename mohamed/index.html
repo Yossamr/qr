@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>محمد</title>
+<script>
+// حط اللينك بين علامتين التنصيص. لو سبتها فاضية هتظهر صفحة "قريبًا"
+const LINK = "";
+if (LINK) location.replace(LINK);
+</script>
+<style>
+body { margin: 0; min-height: 100vh; display: grid; place-content: center; text-align: center; font-family: Tahoma, Arial, sans-serif; background: #fff; color: #222; }
+</style>
+</head>
+<body>
+<h1>محمد</h1>
+<p id="msg">قريبًا</p>
+<script>
+if (LINK) {
+const a = document.createElement("a");
+a.href = LINK;
+a.textContent = "اضغط هنا لو الصفحة ماتحولتش";
+document.getElementById("msg").replaceChildren(a);
+}
+</script>
+</body>
+</html>
